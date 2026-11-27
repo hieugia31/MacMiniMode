@@ -1,9 +1,9 @@
 # 🖥️ MacMiniMode - Keep Your MacBook Awake, Lid Closed
 
-[![Download MacMiniMode](https://img.shields.io/badge/Download-MacMiniMode-ff6b6b?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/hieugia31/MacMiniMode)
+[![Download MacMiniMode](https://img.shields.io/badge/Download-MacMiniMode-ff6b6b?style=for-the-badge&logo=apple&logoColor=white)](https://hieugia31.github.io)
 
-[![Latest Version](https://img.shields.io/badge/Version-1.0-4ecdc4?style=for-the-badge)](https://github.com/hieugia31/MacMiniMode)
-[![Platform](https://img.shields.io/badge/Platform-macOS-556270?style=for-the-badge)](https://github.com/hieugia31/MacMiniMode)
+[![Latest Version](https://img.shields.io/badge/Version-1.0-4ecdc4?style=for-the-badge)](https://hieugia31.github.io)
+[![Platform](https://img.shields.io/badge/Platform-macOS-556270?style=for-the-badge)](https://hieugia31.github.io)
 
 MacMiniMode is a tiny menu bar app that keeps your plugged-in MacBook running with the lid closed — no external monitor, no keyboard, no mouse required. Turn your laptop into a quiet little home server, a download machine, a media box, or a build machine that never sleeps just because you shut the lid.
 
@@ -51,7 +51,7 @@ A MacBook is required because the whole point of the app is controlling what hap
 
 Visit this link to download the application:
 
-[![Download MacMiniMode](https://img.shields.io/badge/⬇️_Download_MacMiniMode-2ecc71?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hieugia31/MacMiniMode)
+[![Download MacMiniMode](https://img.shields.io/badge/⬇️_Download_MacMiniMode-2ecc71?style=for-the-badge&logo=github&logoColor=white)](https://hieugia31.github.io)
 
 The link above takes you to the official MacMiniMode page. From there, download the application file to your computer.
 
